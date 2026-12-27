@@ -2,55 +2,65 @@
 
 # Hi, I'm Sai Harshitha 👋
 
-### Software developer | AI · Data · Human-centered products
+### AI & Data Science · Intelligent applications · Data platforms
 
-I enjoy building practical applications that turn complex ideas into useful experiences—from disaster analysis and personal finance to digital wellness.
+I build practical, human-centered software across AI, data engineering, analytics, and web development.
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshitha1703/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SaiHarshitha1734)
 
 </div>
 
 ---
 
-## 🧭 Dashboard
+## 🧭 At a glance
 
-| 💡 Focus | 🛠️ Tools | 🌱 Currently building |
+| 🤖 AI & machine learning | ⚙️ Data engineering | 📊 Analytics |
 |:--|:--|:--|
-| AI-powered apps, data-driven tools, accessible experiences | Python, JavaScript, React, Node.js, Streamlit, SQLite | Projects that connect useful technology with real-world needs |
+| TensorFlow, LangGraph, LangChain, ChromaDB | Apache Spark, Databricks, Microsoft Fabric, Informatica PowerCenter | Power BI, Tableau, Excel |
 
 ## 🚀 Featured projects
 
-| Project | What it does | Built with |
+| Project | Overview | Tools |
 |:--|:--|:--|
-| [🌍 GeoSentinal](https://github.com/SaiHarshitha1734/GeoSentinal_Main) | Explores disaster analysis using satellite imagery, AI-assisted damage detection, and interactive visualizations. | React, JavaScript |
-| [💸 Ledgerwise](https://github.com/SaiHarshitha1734/Financial-Advisor) | Local-first personal finance dashboard for spending insights, savings goals, and explainable risk signals. | Python, Streamlit |
-| [🧠 Sanova](https://github.com/SaiHarshitha1734/Sanova) | A mental wellness platform bringing together conversational support and wellness tools. | JavaScript, Node.js, Python |
-| [📊 E-commerce Data Toolkit](https://github.com/SaiHarshitha1734/ecom-project) | Generates sample commerce data, loads it into SQLite, and runs useful analysis queries. | Python, SQLite |
+| [🌍 GeoSentinal](https://github.com/SaiHarshitha1734/GeoSentinal_Main) | Disaster analysis platform using satellite imagery and AI-assisted damage assessment. | React, TensorFlow.js, Leaflet, Chart.js |
+| [💸 FinSight](https://github.com/SaiHarshitha1734/Financial-Advisor) | Multi-agent financial tracker for transaction categorization, savings goals, and spending insights. | Python, LangGraph, LangChain, ChromaDB, Pydantic |
+| [🧠 Sanova](https://github.com/SaiHarshitha1734/Sanova) | Digital mental wellness platform with AI-powered tools and real-time chatbot support. | JavaScript, Node.js, Python, p5.speech |
+| [📊 E-commerce Data Toolkit](https://github.com/SaiHarshitha1734/ecom-project) | Generates sample commerce data, loads it into SQLite, and runs analytical queries. | Python, SQLite |
 
-## 🧰 Tech stack
-
-<div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,sqlite,git&perline=8)](https://skillicons.dev)
-
-</div>
-
-## 📈 GitHub activity
+## 🧰 Skills & tools
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SaiHarshitha1734&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/SaiHarshitha1734)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SaiHarshitha1734&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/SaiHarshitha1734)
+[![Skills](https://skillicons.dev/icons?i=python,java,js,html,css,react,nodejs,aws,azure,mysql,sqlite,git&perline=6)](https://skillicons.dev)
 
 </div>
+
+**AI & data:** TensorFlow · Pandas · NumPy · Matplotlib · Gradio · Apache Spark · Databricks · Microsoft Fabric · Informatica PowerCenter  
+**Cloud & databases:** Microsoft Azure · AWS · MySQL · Oracle SQL  
+**Analytics & design:** Power BI · Tableau · Excel · Figma · Spline  
+**Systems:** Linux / Unix
+
+## 🏅 Certifications
+
+- 🧱 **Databricks:** Certified Data Engineer Associate · Certified Generative AI Engineer Associate
+- 🤖 **Anthropic:** Claude Certified Associate: Foundations · Claude Certified Developer: Professional
+- ☁️ **Microsoft:** Azure Fundamentals (AZ-900)
+- ⚡ **Salesforce:** Agentforce Specialist
+- 🔵 **IBM:** Big Data 101 · Journey to Cloud: Envisioning Your Solution
+- 💡 **Infosys:** Introduction to AI · Introduction to Deep Learning
+
+## 📚 Publication
+
+[**Siamese U-Net Approach for Satellite-Based Natural Disaster Analysis**](https://ieeexplore.ieee.org/search/searchresult.jsp?newsearch=true&queryText=Siamese%20U-Net%20Approach%20for%20Satellite-Based%20Natural%20Disaster%20Analysis) — published in IEEE Xplore, in the proceedings of *Data Science for Cyber-Physical Systems Resilience using Advanced Applications (ICDCA)*.
 
 ---
 
 <div align="center">
 
-✨ Thanks for stopping by! Feel free to explore my repositories.
+✨ Thanks for stopping by — explore the projects above!
 
 </div>
